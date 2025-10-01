@@ -87,6 +87,9 @@ I am a recent graduate with a background in Science and Mathematics, deeply pass
 <br>
 
 
+[![An image of @kiisanz's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/kiisanz)](https://holopin.io/@kiisanz)
+
+
 
 
 <!-- Footer -->
