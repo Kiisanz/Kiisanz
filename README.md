@@ -4,13 +4,13 @@
 
 **Software Developer** · Founder of [NXIGMA Foundations](https://github.com/nxigma) · Kuningan, West Java, Indonesia
 
-[[https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white]](https://github.com/kiisanz)
-[[https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/mochamad-rifki-maulana)
-[[https://img.shields.io/badge/X-18181B?style=flat-square&logo=x&logoColor=white]](https://twitter.com/caffeine11)
-[[https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white]](https://instagram.com/rmaulvn)
-[[https://img.shields.io/badge/YouTube-18181B?style=flat-square&logo=youtube&logoColor=white]](https://youtube.com/@theawonnn)
-
-</div>
+<p>
+  <a href="https://github.com/kiisanz"><img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/mochamad-rifki-maulana"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/caffeine11"><img src="https://img.shields.io/badge/X-18181B?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/rmaulvn"><img src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://youtube.com/@theawonnn"><img src="https://img.shields.io/badge/YouTube-18181B?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
 
 ---
 
